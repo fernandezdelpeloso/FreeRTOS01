@@ -1,0 +1,267 @@
+.
+├── Core
+│   ├── Inc
+│   │   ├── main.h
+│   │   ├── stm32f4xx_hal_conf.h
+│   │   └── stm32f4xx_it.h
+│   ├── Src
+│   │   ├── main.c
+│   │   ├── stm32f4xx_hal_msp.c
+│   │   ├── stm32f4xx_it.c
+│   │   ├── syscalls.c
+│   │   ├── sysmem.c
+│   │   └── system_stm32f4xx.c
+│   └── Startup
+│       └── startup_stm32f407vgtx.s
+├── Debug
+│   ├── Core
+│   │   ├── Src
+│   │   │   ├── main.cyclo
+│   │   │   ├── main.d
+│   │   │   ├── main.o
+│   │   │   ├── main.su
+│   │   │   ├── stm32f4xx_hal_msp.cyclo
+│   │   │   ├── stm32f4xx_hal_msp.d
+│   │   │   ├── stm32f4xx_hal_msp.o
+│   │   │   ├── stm32f4xx_hal_msp.su
+│   │   │   ├── stm32f4xx_it.cyclo
+│   │   │   ├── stm32f4xx_it.d
+│   │   │   ├── stm32f4xx_it.o
+│   │   │   ├── stm32f4xx_it.su
+│   │   │   ├── subdir.mk
+│   │   │   ├── syscalls.cyclo
+│   │   │   ├── syscalls.d
+│   │   │   ├── syscalls.o
+│   │   │   ├── syscalls.su
+│   │   │   ├── sysmem.cyclo
+│   │   │   ├── sysmem.d
+│   │   │   ├── sysmem.o
+│   │   │   ├── sysmem.su
+│   │   │   ├── system_stm32f4xx.cyclo
+│   │   │   ├── system_stm32f4xx.d
+│   │   │   ├── system_stm32f4xx.o
+│   │   │   └── system_stm32f4xx.su
+│   │   └── Startup
+│   │       ├── startup_stm32f407vgtx.d
+│   │       ├── startup_stm32f407vgtx.o
+│   │       └── subdir.mk
+│   ├── Drivers
+│   │   └── STM32F4xx_HAL_Driver
+│   │       └── Src
+│   │           ├── stm32f4xx_hal_cortex.cyclo
+│   │           ├── stm32f4xx_hal_cortex.d
+│   │           ├── stm32f4xx_hal_cortex.o
+│   │           ├── stm32f4xx_hal_cortex.su
+│   │           ├── stm32f4xx_hal.cyclo
+│   │           ├── stm32f4xx_hal.d
+│   │           ├── stm32f4xx_hal_dma.cyclo
+│   │           ├── stm32f4xx_hal_dma.d
+│   │           ├── stm32f4xx_hal_dma_ex.cyclo
+│   │           ├── stm32f4xx_hal_dma_ex.d
+│   │           ├── stm32f4xx_hal_dma_ex.o
+│   │           ├── stm32f4xx_hal_dma_ex.su
+│   │           ├── stm32f4xx_hal_dma.o
+│   │           ├── stm32f4xx_hal_dma.su
+│   │           ├── stm32f4xx_hal_exti.cyclo
+│   │           ├── stm32f4xx_hal_exti.d
+│   │           ├── stm32f4xx_hal_exti.o
+│   │           ├── stm32f4xx_hal_exti.su
+│   │           ├── stm32f4xx_hal_flash.cyclo
+│   │           ├── stm32f4xx_hal_flash.d
+│   │           ├── stm32f4xx_hal_flash_ex.cyclo
+│   │           ├── stm32f4xx_hal_flash_ex.d
+│   │           ├── stm32f4xx_hal_flash_ex.o
+│   │           ├── stm32f4xx_hal_flash_ex.su
+│   │           ├── stm32f4xx_hal_flash.o
+│   │           ├── stm32f4xx_hal_flash_ramfunc.cyclo
+│   │           ├── stm32f4xx_hal_flash_ramfunc.d
+│   │           ├── stm32f4xx_hal_flash_ramfunc.o
+│   │           ├── stm32f4xx_hal_flash_ramfunc.su
+│   │           ├── stm32f4xx_hal_flash.su
+│   │           ├── stm32f4xx_hal_gpio.cyclo
+│   │           ├── stm32f4xx_hal_gpio.d
+│   │           ├── stm32f4xx_hal_gpio.o
+│   │           ├── stm32f4xx_hal_gpio.su
+│   │           ├── stm32f4xx_hal.o
+│   │           ├── stm32f4xx_hal_pwr.cyclo
+│   │           ├── stm32f4xx_hal_pwr.d
+│   │           ├── stm32f4xx_hal_pwr_ex.cyclo
+│   │           ├── stm32f4xx_hal_pwr_ex.d
+│   │           ├── stm32f4xx_hal_pwr_ex.o
+│   │           ├── stm32f4xx_hal_pwr_ex.su
+│   │           ├── stm32f4xx_hal_pwr.o
+│   │           ├── stm32f4xx_hal_pwr.su
+│   │           ├── stm32f4xx_hal_rcc.cyclo
+│   │           ├── stm32f4xx_hal_rcc.d
+│   │           ├── stm32f4xx_hal_rcc_ex.cyclo
+│   │           ├── stm32f4xx_hal_rcc_ex.d
+│   │           ├── stm32f4xx_hal_rcc_ex.o
+│   │           ├── stm32f4xx_hal_rcc_ex.su
+│   │           ├── stm32f4xx_hal_rcc.o
+│   │           ├── stm32f4xx_hal_rcc.su
+│   │           ├── stm32f4xx_hal.su
+│   │           └── subdir.mk
+│   ├── FreeRTOS01.map
+│   ├── makefile
+│   ├── objects.list
+│   ├── objects.mk
+│   └── sources.mk
+├── Drivers
+│   ├── CMSIS
+│   │   ├── Device
+│   │   │   └── ST
+│   │   │       └── STM32F4xx
+│   │   │           ├── Include
+│   │   │           │   ├── stm32f407xx.h
+│   │   │           │   ├── stm32f4xx.h
+│   │   │           │   └── system_stm32f4xx.h
+│   │   │           ├── LICENSE.txt
+│   │   │           └── Source
+│   │   │               └── Templates
+│   │   ├── Include
+│   │   │   ├── cachel1_armv7.h
+│   │   │   ├── cmsis_armcc.h
+│   │   │   ├── cmsis_armclang.h
+│   │   │   ├── cmsis_armclang_ltm.h
+│   │   │   ├── cmsis_compiler.h
+│   │   │   ├── cmsis_gcc.h
+│   │   │   ├── cmsis_iccarm.h
+│   │   │   ├── cmsis_version.h
+│   │   │   ├── core_armv81mml.h
+│   │   │   ├── core_armv8mbl.h
+│   │   │   ├── core_armv8mml.h
+│   │   │   ├── core_cm0.h
+│   │   │   ├── core_cm0plus.h
+│   │   │   ├── core_cm1.h
+│   │   │   ├── core_cm23.h
+│   │   │   ├── core_cm33.h
+│   │   │   ├── core_cm35p.h
+│   │   │   ├── core_cm3.h
+│   │   │   ├── core_cm4.h
+│   │   │   ├── core_cm55.h
+│   │   │   ├── core_cm7.h
+│   │   │   ├── core_cm85.h
+│   │   │   ├── core_sc000.h
+│   │   │   ├── core_sc300.h
+│   │   │   ├── core_starmc1.h
+│   │   │   ├── mpu_armv7.h
+│   │   │   ├── mpu_armv8.h
+│   │   │   ├── pac_armv81.h
+│   │   │   ├── pmu_armv8.h
+│   │   │   └── tz_context.h
+│   │   └── LICENSE.txt
+│   └── STM32F4xx_HAL_Driver
+│       ├── Inc
+│       │   ├── Legacy
+│       │   │   └── stm32_hal_legacy.h
+│       │   ├── stm32f4xx_hal_cortex.h
+│       │   ├── stm32f4xx_hal_def.h
+│       │   ├── stm32f4xx_hal_dma_ex.h
+│       │   ├── stm32f4xx_hal_dma.h
+│       │   ├── stm32f4xx_hal_exti.h
+│       │   ├── stm32f4xx_hal_flash_ex.h
+│       │   ├── stm32f4xx_hal_flash.h
+│       │   ├── stm32f4xx_hal_flash_ramfunc.h
+│       │   ├── stm32f4xx_hal_gpio_ex.h
+│       │   ├── stm32f4xx_hal_gpio.h
+│       │   ├── stm32f4xx_hal.h
+│       │   ├── stm32f4xx_hal_pwr_ex.h
+│       │   ├── stm32f4xx_hal_pwr.h
+│       │   ├── stm32f4xx_hal_rcc_ex.h
+│       │   ├── stm32f4xx_hal_rcc.h
+│       │   ├── stm32f4xx_ll_bus.h
+│       │   ├── stm32f4xx_ll_cortex.h
+│       │   ├── stm32f4xx_ll_dma.h
+│       │   ├── stm32f4xx_ll_exti.h
+│       │   ├── stm32f4xx_ll_gpio.h
+│       │   ├── stm32f4xx_ll_pwr.h
+│       │   ├── stm32f4xx_ll_rcc.h
+│       │   ├── stm32f4xx_ll_system.h
+│       │   └── stm32f4xx_ll_utils.h
+│       ├── LICENSE.txt
+│       └── Src
+│           ├── stm32f4xx_hal.c
+│           ├── stm32f4xx_hal_cortex.c
+│           ├── stm32f4xx_hal_dma.c
+│           ├── stm32f4xx_hal_dma_ex.c
+│           ├── stm32f4xx_hal_exti.c
+│           ├── stm32f4xx_hal_flash.c
+│           ├── stm32f4xx_hal_flash_ex.c
+│           ├── stm32f4xx_hal_flash_ramfunc.c
+│           ├── stm32f4xx_hal_gpio.c
+│           ├── stm32f4xx_hal_pwr.c
+│           ├── stm32f4xx_hal_pwr_ex.c
+│           ├── stm32f4xx_hal_rcc.c
+│           └── stm32f4xx_hal_rcc_ex.c
+├── FreeRTOS01 Debug.launch
+├── FreeRTOS01.ioc
+├── STM32F407VGTX_FLASH.ld
+├── STM32F407VGTX_RAM.ld
+├── ThirdParty
+│   └── FreeRTOS
+│       ├── CMakeLists.txt
+│       ├── croutine.c
+│       ├── cspell.config.yaml
+│       ├── event_groups.c
+│       ├── examples
+│       │   ├── cmake_example
+│       │   │   ├── CMakeLists.txt
+│       │   │   └── main.c
+│       │   ├── coverity
+│       │   │   ├── CMakeLists.txt
+│       │   │   ├── coverity_misra.config
+│       │   │   ├── FreeRTOSConfig.h
+│       │   │   └── README.md
+│       │   ├── README.md
+│       │   └── template_configuration
+│       │       ├── FreeRTOSConfig.h
+│       │       └── readme.md
+│       ├── GitHub-FreeRTOS-Kernel-Home.url
+│       ├── History.txt
+│       ├── include
+│       │   ├── atomic.h
+│       │   ├── CMakeLists.txt
+│       │   ├── croutine.h
+│       │   ├── deprecated_definitions.h
+│       │   ├── event_groups.h
+│       │   ├── FreeRTOSConfig.h
+│       │   ├── FreeRTOS.h
+│       │   ├── list.h
+│       │   ├── message_buffer.h
+│       │   ├── mpu_prototypes.h
+│       │   ├── mpu_syscall_numbers.h
+│       │   ├── mpu_wrappers.h
+│       │   ├── newlib-freertos.h
+│       │   ├── picolibc-freertos.h
+│       │   ├── portable.h
+│       │   ├── projdefs.h
+│       │   ├── queue.h
+│       │   ├── semphr.h
+│       │   ├── stack_macros.h
+│       │   ├── StackMacros.h
+│       │   ├── stdint.readme
+│       │   ├── stream_buffer.h
+│       │   ├── task.h
+│       │   └── timers.h
+│       ├── LICENSE.md
+│       ├── list.c
+│       ├── manifest.yml
+│       ├── MISRA.md
+│       ├── portable
+│       │   ├── GCC
+│       │   │   └── ARM_CM4F
+│       │   │       ├── port.c
+│       │   │       └── portmacro.h
+│       │   ├── MemMang
+│       │   │   ├── heap_4.c
+│       │   │   └── ReadMe.url
+│       │   └── readme.txt
+│       ├── queue.c
+│       ├── Quick_Start_Guide.url
+│       ├── README.md
+│       ├── stream_buffer.c
+│       ├── tasks.c
+│       └── timers.c
+└── tree.txt
+
+36 directories, 229 files
